@@ -18,7 +18,7 @@ highlights:
       centros de datos
     summary: 'El proyecto llamado "Starmind", busca capitalizar las características
       del espacio que favorecen los centros de datos.  Los efectos que podría
-      tener llevan a preguntarse si se abre la discusión por la propiedad de la
-      atmósfera. '
+      tener llevan a preguntarse si se abrirá un debate sobre los límites en la
+      ocupación del espacio y la atmósfera por parte de privados. '
     url: https://finance.yahoo.com/technology/ai/articles/spacex-gets-approval-1-million-023847485.html
 ---
